@@ -9,7 +9,7 @@
 ### `> Whoami`
 Hey! I'm **João Vítor**, a Data Analyst & Python Developer based in Salvador, Brazil.
 
-I build data solutions that turn raw information into strategic decisions — from automated workflows and KPI platforms to fullstack web applications.
+I build data solutions that turn raw information into strategic decisions, from automated workflows and KPI platforms to fullstack web applications.
 
 <p>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=500&color=38BDAE&width=435&lines=Full+Stack+Developmennt;Data+Analysis;Kaizen+%2F+%E6%94%B9%E5%96%84" alt="Typing Animation" />
