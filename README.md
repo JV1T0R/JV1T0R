@@ -3,10 +3,8 @@
 <br>
 
 <p align="center">
-  <a href="mailto:seuemail@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-  <a href="https://www.linkedin.com/in/seu-usuario"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://seu-portfolio.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
-</p>  
+  <img src="https://streak-stats.demolab.com?user=SEU_USUARIO&background=0A0A0A&ring=D4FF3A&fire=D4FF3A&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D4FF3A&sideLabels=D4FF3A&dates=999999" alt="GitHub streak">
+</p>
 
 <br>
 
@@ -31,10 +29,15 @@
 
 <br>
 
-## By the numbers
+## Let's Connect the Dots
+
+<br>
 
 <p>
-  <img src="https://streak-stats.demolab.com?user=SEU_USUARIO&background=0A0A0A&ring=D4FF3A&fire=D4FF3A&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D4FF3A&sideLabels=D4FF3A&dates=999999" alt="GitHub streak">
-</p>
+  <a href="mailto:jvticontato@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+  <a href="https://www.linkedin.com/in/jo%C3%A3opamponet/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://joaopamponet.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
+</p> 
+
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=D4FF3A&section=footer" />
