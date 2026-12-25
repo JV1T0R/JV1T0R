@@ -10,14 +10,11 @@
 
 ## About Me
 
-<p>
-  I'm a programmer with growing expertise in **data analysis** and **software development**. 
-  Driven by curiosity about how technology solves complex problems, I build applications and analyze data that deliver real value to businesses.
-  
-  I hold a degree in **Systems Analysis and Development** and a postgraduate degree in **Information Security**. 
-  I enjoy contributing to innovative projects and I'm especially interested in the intersection of **AI and traditional software development**,
-  where I believe the next generation of transformative applications will emerge.
-</p>
+I'm a programmer with growing expertise in **data analysis** and **software development**. Driven by curiosity about how technology solves complex problems, I build applications and analyze data that deliver real value to businesses.
+
+I hold a degree in **Systems Analysis and Development** and a postgraduate degree in **Information Security**. I enjoy contributing to innovative projects and I'm especially interested in the intersection of **AI and traditional software development**, where I believe the next generation of transformative applications will emerge.
+
+<br>
 
 ## My Toolbox
 
@@ -38,6 +35,5 @@
   <a href="https://www.linkedin.com/in/jo%C3%A3opamponet/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://joaopamponet.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
 </p> 
-
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=D4FF3A&section=footer" />
