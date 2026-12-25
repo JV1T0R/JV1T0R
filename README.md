@@ -3,7 +3,7 @@
 <br>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SEU_USUARIO&background=0A0A0A&ring=D4FF3A&fire=D4FF3A&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D4FF3A&sideLabels=D4FF3A&dates=999999" alt="GitHub streak">
+  <img src="https://streak-stats.demolab.com?user=JV1T0R&background=0A0A0A&ring=D4FF3A&fire=D4FF3A&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D4FF3A&sideLabels=D4FF3A&dates=999999" alt="GitHub streak">
 </p>
 
 <br>
