@@ -10,7 +10,7 @@
 
 ## About Me
 
-I'm a programmer with growing expertise in **data analysis** and **software development**. Driven by curiosity about how technology solves complex problems, I build applications and analyze data that deliver real value to businesses.
+I'm a Full Stack Developer focused on **AI integration** and **process automation**. I currently build internal platforms, MCP servers and AI integrations, and work on cybersecurity.
 
 I hold a degree in **Systems Analysis and Development** and a postgraduate degree in **Information Security**. I enjoy contributing to innovative projects and I'm especially interested in the intersection of **AI and traditional software development**, where I believe the next generation of transformative applications will emerge.
 
